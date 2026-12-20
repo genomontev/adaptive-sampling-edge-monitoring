@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Adaptive Sampling for Low-Overhead Linux System Monitoring on Edge Devices: Code and Data"
+authors:
+  - family-names: Monteverde
+    given-names: Eugene B.
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+keywords:
+  - edge computing
+  - system monitoring
+  - adaptive sampling
+  - Linux
+  - Raspberry Pi
+  - Docker
